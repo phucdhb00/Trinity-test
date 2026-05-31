@@ -1,0 +1,11 @@
+package trinity.oppe_be.exception;
+
+import org.springframework.http.HttpStatus;
+import org.springframework.web.bind.annotation.ResponseStatus;
+
+@ResponseStatus(HttpStatus.NOT_FOUND)
+public class PromotionNotFoundException extends RuntimeException {
+    public PromotionNotFoundException(Long id) {
+        super("Promotion not found with id: " + id);
+    }
+}
