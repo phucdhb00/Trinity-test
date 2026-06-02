@@ -48,7 +48,7 @@ class GlobalExceptionHandlerTest {
 
         assertThat(response.getStatusCode()).isEqualTo(HttpStatus.NOT_FOUND);
         assertThat(response.getBody()).isNotNull();
-        assertThat(response.getBody().getMessage()).isEqualTo("id=10");
+        assertThat(response.getBody().getMessage()).isEqualTo("Product not found with sku: id=10");
         assertThat(response.getBody().getPath()).isEqualTo("/api/v1/products/10");
     }
 

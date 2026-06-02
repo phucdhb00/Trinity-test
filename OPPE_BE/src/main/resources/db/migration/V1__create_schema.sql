@@ -13,7 +13,7 @@ CREATE TABLE promotions (
     id          BIGSERIAL PRIMARY KEY,
     type        VARCHAR(50)  NOT NULL,
     description VARCHAR(255) NOT NULL,
-    config      JSONB        NOT NULL,
+    config      TEXT         NOT NULL,
     active      BOOLEAN      NOT NULL DEFAULT TRUE,
     created_at  TIMESTAMP    NOT NULL DEFAULT NOW(),
     updated_at  TIMESTAMP    NOT NULL DEFAULT NOW()

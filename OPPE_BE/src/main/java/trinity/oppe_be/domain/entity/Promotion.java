@@ -27,12 +27,12 @@ public class Promotion {
     private String description;
 
     /**
-     * JSONB column storing type-specific config, e.g.:
+     * JSON text storing type-specific config, e.g.:
      *   PERCENTAGE_DISCOUNT: {"discountPercent": 10}
      *   BUY_X_GET_Y:         {"buyX": 2, "freeY": 1}
      *   VIP_DISCOUNT:        {"discountPercent": 5}
      */
-    @Column(nullable = false, columnDefinition = "jsonb")
+    @Column(nullable = false, columnDefinition = "text")
     private String config;
 
     @Column(nullable = false)

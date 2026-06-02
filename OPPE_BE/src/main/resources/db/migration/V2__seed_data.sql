@@ -10,17 +10,17 @@ INSERT INTO products (sku, name, price) VALUES
 INSERT INTO promotions (type, description, config, active) VALUES
     ('PERCENTAGE_DISCOUNT',
      '10% off order total',
-     '{"discountPercent": 10}'::jsonb,
+     '{"discountPercent": 10}',
      TRUE),
 
     ('BUY_X_GET_Y',
      'Buy 2 Get 1 Free',
-     '{"buyX": 2, "freeY": 1}'::jsonb,
+     '{"buyX": 2, "freeY": 1}',
      TRUE),
 
     ('VIP_DISCOUNT',
      'VIP customer extra 5% discount',
-     '{"discountPercent": 5}'::jsonb,
+     '{"discountPercent": 5}',
      TRUE);
 
 -- Coupons
